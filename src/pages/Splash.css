@@ -1,0 +1,49 @@
+.splash-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centra vertical */
+  align-items: center;     /* centra horizontal */
+  width: 100vw;            /* ancho completo */
+  height: 100vh;           /* alto completo */
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.splash-logo {
+  width: 150px;
+  max-width: 50%;
+  animation: bounce 1s ease infinite alternate;
+}
+
+.splash-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* Animaciones opcionales */
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-10px); }
+}
+
+
+/* Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+} 
+
+/* Responsive */
+@media (min-width: 768px) {
+  .splash-title { font-size: 2.5rem; }
+  .splash-logo { width: 150px; }
+}
